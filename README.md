@@ -30,7 +30,7 @@ Manage your campaigns, track NPCs, organize encounters, and keep detailed sessio
 ## 📥 Download & Installation
 
 ### Windows
-Download the latest release from the [Releases](https://github.com/Vasilis92/Spellbook-Steel-DM-Edition/releases) page and run the setup executable.
+Download the latest release from the [Releases](https://github.com/Vasilis92/Spellbook-Steel-DM-Edition-exe/releases) page and run the setup executable.
 
 The application will create a `spellbooksteel_dm.db` SQLite database file to store your campaign and session data.
 
